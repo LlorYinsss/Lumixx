@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumix</title>
+    <link rel="stylesheet" href="./../css/design-system.css" />
+    <link rel="stylesheet" href="./../css/landing.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#top" class="brand" aria-label="Lumix home">Lumix</a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="#how-it-works">How it works</a>
+          <a href="#communities">Communities</a>
+          <a href="./login.html">Log in</a>
+          <a href="./signup.html" class="btn btn-primary btn-sm">Get started</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow">A social platform for real-world hobbies</p>
+          <h1 class="hero-heading">
+            Find people who share <span class="accent">your hobbies.</span>
+          </h1>
+          <p class="hero-sub">
+            Discover local hobby groups, join communities that match your
+            interests, and RSVP to real activities like hikes, photo walks,
+            cooking sessions, and game nights.
+          </p>
+
+          <div class="hero-cta">
+            <a href="./signup.html" class="btn btn-primary btn-lg"
+              >Get started</a
+            >
+            <a href="./login.html" class="btn btn-ghost btn-lg">Log in</a>
+          </div>
+
+          <div class="interest-row" aria-label="Example hobby categories">
+            <span>Hiking</span>
+            <span>Photography</span>
+            <span>Board games</span>
+            <span>Cooking</span>
+            <span>Art</span>
+            <span>Fitness</span>
+          </div>
+        </div>
+
+        <aside class="hero-visual" aria-label="Lumix preview">
+          <div class="app-window">
+            <div class="window-top">
+              <div class="window-dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <p>Lumix preview</p>
+            </div>
+
+            <div class="preview-panel preview-panel-primary">
+              <div>
+                <p class="panel-label">Community spotlight</p>
+                <h2>Weekend city photo walk</h2>
+                <p class="panel-copy">
+                  Meet other photographers, share favorite routes, and RSVP for
+                  the next group walk.
+                </p>
+              </div>
+              <div class="avatar-stack" aria-hidden="true">
+                <span>AL</span>
+                <span>MK</span>
+                <span>RS</span>
+              </div>
+            </div>
+
+            <div class="preview-grid">
+              <div class="preview-panel">
+                <p class="panel-label">What members can do</p>
+                <ul class="mini-list">
+                  <li>Join a board game table</li>
+                  <li>Save your hiking meetup</li>
+                  <li>Message members before you go</li>
+                </ul>
+              </div>
+
+              <div class="preview-panel">
+                <p class="panel-label">Popular interests</p>
+                <div class="mini-tags" aria-hidden="true">
+                  <span>Pottery</span>
+                  <span>Run clubs</span>
+                  <span>Book clubs</span>
+                  <span>Tennis</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="how-it-works" class="section-shell content-section">
+        <div class="section-heading">
+          <p class="section-kicker">How it works</p>
+          <h2>Go from shared interests to real plans.</h2>
+          <p>
+            Lumix helps people keep hobby discovery, community, and attendance
+            in one place so meeting up feels easy to repeat.
+          </p>
+        </div>
+
+        <div class="card-grid three-up">
+          <article class="info-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M5 7h14M5 12h10M5 17h8"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <p class="card-step">Step 1</p>
+            <h3>Choose interests</h3>
+            <p>Pick the hobbies you love so Lumix can show relevant groups.</p>
+          </article>
+
+          <article class="info-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM5 19a7 7 0 0 1 14 0"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <p class="card-step">Step 2</p>
+            <h3>Join communities</h3>
+            <p>Connect with like-minded people who already share your pace.</p>
+          </article>
+
+          <article class="info-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 21s7-4.4 7-11a4 4 0 0 0-7-2.6A4 4 0 0 0 5 10c0 6.6 7 11 7 11Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <p class="card-step">Step 3</p>
+            <h3>Meet up or book an activity</h3>
+            <p>RSVP, show up, and turn online coordination into a real plan.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell content-section">
+        <div class="section-heading">
+          <p class="section-kicker">What you can do with Lumix</p>
+          <h2>Use one service for the whole hobby experience.</h2>
+          <p>
+            Browse, coordinate, and keep plans moving without bouncing between
+            scattered group chats and event threads.
+          </p>
+        </div>
+
+        <div class="card-grid four-up">
+          <article class="feature-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M4 7h16M4 12h16M4 17h10"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3>Browse hobby communities</h3>
+            <p>Explore groups built around the activities you already enjoy.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M7 3v4M17 3v4M4 9h16M6 6h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>RSVP to local activities</h3>
+            <p>Keep track of upcoming events and confirm your spot quickly.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M6 8h12M6 12h8M6 16h5M5 4h14a2 2 0 0 1 2 2v12l-4-3H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3>Message members</h3>
+            <p>Chat with people in the group before you meet in person.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 21c4-4.2 7-7.2 7-11a7 7 0 1 0-14 0c0 3.8 3 6.8 7 11Z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <circle
+                  cx="12"
+                  cy="10"
+                  r="2.5"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                />
+              </svg>
+            </div>
+            <h3>Discover events nearby</h3>
+            <p>See what is happening close to you and join plans that fit.</p>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="communities"
+        class="section-shell content-section category-section"
+      >
+        <div class="section-heading">
+          <p class="section-kicker">Hobby categories</p>
+          <h2>See the kinds of communities people come to Lumix for.</h2>
+          <p>
+            Start with a familiar interest, then explore adjacent groups as your
+            routine grows.
+          </p>
+        </div>
+
+        <div class="category-grid">
+          <a href="./signup.html" class="category-card">Hiking</a>
+          <a href="./signup.html" class="category-card">Photography</a>
+          <a href="./signup.html" class="category-card">Board games</a>
+          <a href="./signup.html" class="category-card">Cooking</a>
+          <a href="./signup.html" class="category-card">Art</a>
+          <a href="./signup.html" class="category-card">Fitness</a>
+          <a href="./signup.html" class="category-card">Book clubs</a>
+          <a href="./signup.html" class="category-card">Pottery</a>
+        </div>
+      </section>
+
+      <section class="section-shell content-section">
+        <div class="section-heading">
+          <p class="section-kicker">Community highlights</p>
+          <h2>Designed for recurring groups and real attendance.</h2>
+          <p>
+            These examples show the kinds of communities Lumix helps people
+            organize, revisit, and grow over time.
+          </p>
+        </div>
+
+        <div class="card-grid three-up">
+          <article class="story-card">
+            <p class="story-tag">Photo walks</p>
+            <h3>Share routes, timing, and who is joining.</h3>
+            <p>
+              Great for communities that want a reliable place to post meetup
+              details before the next walk.
+            </p>
+          </article>
+
+          <article class="story-card">
+            <p class="story-tag">Board game nights</p>
+            <h3>Fill tables without endless back-and-forth.</h3>
+            <p>
+              Useful when groups need RSVPs, quick messaging, and a clearer view
+              of who is actually coming.
+            </p>
+          </article>
+
+          <article class="story-card">
+            <p class="story-tag">Fitness crews</p>
+            <h3>Keep weekly plans visible and easy to repeat.</h3>
+            <p>
+              A good fit for communities that meet often and want one home for
+              updates, events, and new members.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell cta-section">
+        <div class="cta-card">
+          <div>
+            <p class="section-kicker">Ready to get started?</p>
+            <h2>
+              Join Lumix and start turning shared hobbies into real plans.
+            </h2>
+            <p class="cta-copy">
+              Create your account, choose your interests, and find communities
+              you can keep showing up for.
+            </p>
+          </div>
+
+          <a href="./signup.html" class="btn btn-primary btn-lg"
+            >Sign up for free</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./../js/landing.js"></script>
+  </body>
+</html>
