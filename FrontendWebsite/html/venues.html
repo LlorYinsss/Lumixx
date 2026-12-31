@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Venues</title>
+    <link rel="stylesheet" href="./css/design-system.css" />
+    <link rel="stylesheet" href="./css/shared.css" />
+    <link rel="stylesheet" href="./css/home.css" />
+  </head>
+  <body>
+    <!-- ============ SIDEBAR ============ -->
+    <nav class="sidebar" id="sidebar">
+      <ul class="sidebar-list">
+        <li class="sidebar-item">
+          <a href="home.html" class="sidebar-link">
+            <span class="sidebar-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3 11.5L12 4l9 7.5"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M5.5 9.5V19a1 1 0 0 0 1 1H10a.5.5 0 0 0 .5-.5V15a1.5 1.5 0 0 1 3 0v4.5a.5.5 0 0 0 .5.5h3.5a1 1 0 0 0 1-1V9.5"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span class="sidebar-label">Home</span>
+          </a>
+        </li>
+
+        <li class="sidebar-item">
+          <a href="messages.html" class="sidebar-link">
+            <span class="sidebar-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M21 3L10.5 13.5"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M21 3L14.5 21l-4-7.5L3 9.5 21 3z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span class="sidebar-label">Messages</span>
+          </a>
+        </li>
+
+        <li class="sidebar-item active">
+          <a href="venues.html" class="sidebar-link">
+            <span class="sidebar-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 21V9.5L12 4l8 5.5V21"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9 21v-6h6v6"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span class="sidebar-label">Venues</span>
+          </a>
+        </li>
+
+        <li class="sidebar-item">
+          <a href="profile.html" class="sidebar-link">
+            <span class="sidebar-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="12"
+                  cy="8"
+                  r="3.5"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                />
+                <path
+                  d="M4.5 20c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            <span class="sidebar-label">Profile</span>
+          </a>
+        </li>
+      </ul>
+
+      <ul class="sidebar-list sidebar-bottom">
+        <li class="sidebar-item more-item">
+          <button
+            type="button"
+            class="sidebar-link more-trigger"
+            id="moreTrigger"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >
+            <span class="sidebar-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 7h16M4 12h16M4 17h16"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            <span class="sidebar-label">More</span>
+          </button>
+
+          <div class="more-menu" id="moreMenu">
+            <button type="button" class="more-menu-link" id="logoutBtn">
+              Log out
+            </button>
+          </div>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- ============ MAIN CONTENT ============ -->
+    <main class="content">
+      <header class="page-header">
+        <h1>Venues</h1>
+        <p class="subtitle">
+          Browse venues listed by other players, or list your own to earn money.
+        </p>
+      </header>
+
+      <div class="search-row ui-toolbar">
+        <div class="search-bar ui-search-field">
+          <svg
+            class="search-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              cx="11"
+              cy="11"
+              r="7"
+              stroke="currentColor"
+              stroke-width="1.8"
+            />
+            <path
+              d="M21 21l-4.3-4.3"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+          </svg>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by sport, location..."
+          />
+        </div>
+        <button
+          class="post-request-btn ui-action-button"
+          id="postRequestBtn"
+          type="button"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M12 5v14M5 12h14"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+          List a Venue
+        </button>
+      </div>
+
+      <section class="card-grid" id="cardGrid" aria-live="polite"></section>
+    </main>
+
+    <!-- ============ POST REQUEST MODAL ============ -->
+    <div class="modal-overlay" id="requestModalOverlay">
+      <div
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="requestModalTitle"
+      >
+        <div class="modal-header">
+          <h2 id="requestModalTitle">List a venue</h2>
+          <button
+            type="button"
+            class="modal-close"
+            id="requestModalClose"
+            aria-label="Close"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M6 6l12 12M18 6L6 18"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <form id="requestForm" class="modal-form">
+          <label class="form-field">
+            <span>Name</span>
+            <input
+              type="text"
+              name="name"
+              placeholder="e.g. Downtown Court"
+              required
+            />
+          </label>
+
+          <label class="form-field">
+            <span>Sport</span>
+            <input
+              type="text"
+              name="sport"
+              placeholder="e.g. Basketball, Tennis, Soccer"
+            />
+          </label>
+
+          <label class="form-field">
+            <span>Photos / Videos</span>
+            <input
+              type="file"
+              id="photosInput"
+              name="photos"
+              accept="image/*,video/*"
+              multiple
+            />
+            <small class="field-hint"
+              >Up to 20 files. Photos max 15MB, videos max 300MB.</small
+            >
+          </label>
+
+          <label class="form-field">
+            <span>Location</span>
+            <input
+              type="text"
+              name="location"
+              placeholder="e.g. Downtown, near Central Park"
+              required
+            />
+          </label>
+
+          <label class="form-field">
+            <span>Description</span>
+            <textarea
+              name="description"
+              placeholder="Describe the space, capacity, parking, or house rules"
+              rows="4"
+              required
+            ></textarea>
+          </label>
+
+          <div class="form-row">
+            <label class="form-field">
+              <span>Price per Hour ($)</span>
+              <input
+                type="number"
+                name="pricePerHour"
+                min="0"
+                step="1"
+                placeholder="25"
+                required
+              />
+            </label>
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn-secondary" id="requestModalCancel">
+              Cancel
+            </button>
+            <button type="submit" class="btn-primary">List Venue</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ============ VENUE DETAIL MODAL ============ -->
+    <div class="modal-overlay" id="detailModalOverlay">
+      <div
+        class="modal venue-detail-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="detailModalTitle"
+      >
+        <div class="modal-header">
+          <h2 id="detailModalTitle">Venue details</h2>
+          <button
+            type="button"
+            class="modal-close"
+            id="detailModalClose"
+            aria-label="Close"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M6 6l12 12M18 6L6 18"
+                stroke="currentColor"
+                stroke-width="1.8"
+              />
+            </svg>
+          </button>
+        </div>
+        <div class="venue-detail-body" id="detailModalBody"></div>
+      </div>
+    </div>
+
+    <script type="module" src="./../js/shared.js"></script>
+    <script type="module" src="./../js/venues.js"></script>
+  </body>
+</html>
