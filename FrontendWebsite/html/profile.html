@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile</title>
+    <link rel="stylesheet" href="./../css/design-system.css" />
+    <link rel="stylesheet" href="./../css/shared.css" />
+    <link rel="stylesheet" href="./../css/profile.css" />
+  </head>
+  <body>
+    <nav class="sidebar" id="sidebar">
+      <ul class="sidebar-list">
+        <li class="sidebar-item">
+          <a href="home.html" class="sidebar-link">
+            <span class="sidebar-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3 11.5L12 4l9 7.5"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M5.5 9.5V19a1 1 0 0 0 1 1H10a.5.5 0 0 0 .5-.5V15a1.5 1.5 0 0 1 3 0v4.5a.5.5 0 0 0 .5.5h3.5a1 1 0 0 0 1-1V9.5"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span class="sidebar-label">Home</span>
+          </a>
+        </li>
+
+        <li class="sidebar-item">
+          <a href="messages.html" class="sidebar-link">
+            <span class="sidebar-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M21 3L10.5 13.5"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M21 3L14.5 21l-4-7.5L3 9.5 21 3z"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span class="sidebar-label">Messages</span>
+          </a>
+        </li>
+
+        <li class="sidebar-item">
+          <a href="venues.html" class="sidebar-link">
+            <span class="sidebar-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 21V9.5L12 4l8 5.5V21"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9 21v-6h6v6"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <span class="sidebar-label">Venues</span>
+          </a>
+        </li>
+
+        <li class="sidebar-item active">
+          <a href="profile.html" class="sidebar-link">
+            <span class="sidebar-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="12"
+                  cy="8"
+                  r="3.5"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                />
+                <path
+                  d="M4.5 20c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            <span class="sidebar-label">Profile</span>
+          </a>
+        </li>
+      </ul>
+
+      <ul class="sidebar-list sidebar-bottom">
+        <li class="sidebar-item more-item">
+          <button
+            type="button"
+            class="sidebar-link more-trigger"
+            id="moreTrigger"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >
+            <span class="sidebar-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M4 7h16M4 12h16M4 17h16"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            <span class="sidebar-label">More</span>
+          </button>
+
+          <div class="more-menu" id="moreMenu">
+            <button type="button" class="more-menu-link" id="logoutBtn">
+              Log out
+            </button>
+          </div>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- ============ MAIN CONTENT ============ -->
+    <main class="content">
+      <section class="profile-header">
+        <div class="profile-avatar" id="profileAvatar" aria-hidden="true">
+          LU
+        </div>
+        <div class="profile-header-info">
+          <h1 class="profile-name" id="profileName">Full name</h1>
+          <p class="profile-display-name" id="profileDisplayName">Full name</p>
+          <p class="profile-bio" id="profileBio" hidden></p>
+        </div>
+        <a
+          class="profile-edit-btn"
+          id="editProfileBtn"
+          href="./edit-profile.html"
+          >Edit Profile</a
+        >
+      </section>
+
+      <section class="profile-stats" id="profileStats"></section>
+
+      <nav class="profile-tabs">
+        <button class="profile-tab active" data-tab="posted">Posted</button>
+        <button class="profile-tab" data-tab="applied">Applied</button>
+        <button class="profile-tab" data-tab="venueRequests">
+          Venue Requests
+        </button>
+        <button class="profile-tab" data-tab="wallet">Wallet</button>
+        <button class="profile-tab" data-tab="notifications">
+          Notifications
+        </button>
+      </nav>
+
+      <section class="profile-grid" id="profileGrid"></section>
+    </main>
+
+    <!-- ============ DETAIL MODAL ============ -->
+    <div class="modal-overlay" id="detailModalOverlay">
+      <div
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="detailModalTitle"
+      >
+        <div class="modal-header">
+          <h2 id="detailModalTitle">Details</h2>
+          <button
+            type="button"
+            class="modal-close"
+            id="detailModalClose"
+            aria-label="Close"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M6 6l12 12M18 6L6 18"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+        <div class="modal-form" id="detailModalBody"></div>
+      </div>
+    </div>
+
+    <script type="module" src="./../js/shared.js"></script>
+    <script type="module" src="./../js/profile.js"></script>
+  </body>
+</html>
